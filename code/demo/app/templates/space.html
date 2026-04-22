@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Embedding Space Visualization</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+    <style>
+        body { font-family: sans-serif; margin: 0; background-color: #111827; color: white; overflow: hidden; }
+        #info-panel { position: absolute; top: 10px; left: 10px; background: rgba(31, 41, 55, 0.8); backdrop-filter: blur(5px); padding: 15px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.2); border: 1px solid rgba(255,255,255,0.1); max-width: 300px; }
+        #loader { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; font-size: 1.2em; }
+        #tooltip { position: absolute; display: none; background: rgba(0,0,0,0.85); color: white; padding: 8px 12px; border-radius: 4px; pointer-events: none; font-size: 14px; }
+        #back-button { position: absolute; top: 20px; right: 20px; padding: 10px 15px; background: rgba(255,255,255,0.9); border: 1px solid #ccc; border-radius: 8px; text-decoration: none; color: #333; box-shadow: 0 2px 5px rgba(0,0,0,0.1); font-weight: 500; }
+        h1 { margin-top: 0; }
+    </style>
+</head>
+<body>
+    <div id="info-panel">
+        <h1>Embedding Space</h1>
+        <p>Gallery points are colored by class. The query point is the golden star.</p>
+        <div id="loader">Loading 3D data...</div>
+    </div>
+    <!-- You can make this link back to your main dashboard -->
+    <a href="{{ url_for('model') }}" id="back-button">&larr; Back to Model</a>
+    <div id="tooltip"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+
+    <script>
+        let camera, scene, renderer, controls;
+        let raycaster, mouse;
+        let objects = [];
+        let intersected;
+        let scaleFactor = 1.0;
+
+        const tooltip = document.getElementById('tooltip');
+        const loader = document.getElementById('loader');
+        
+        async function main() {
+            init();
+            animate();
+            await loadData();
+        }
+
+        async function loadData() {
+            try {
+                // Use a cache-busting query parameter to ensure we get the latest file
+                const dataUrl = `{{ url_for('static', filename='data/embeddings.json') }}?v=${new Date().getTime()}`;
+                const response = await fetch(dataUrl); 
+                if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+                const data = await response.json();
+                
+                populateScene(data);
+                loader.style.display = 'none';
+            } catch (error) {
+                loader.innerHTML = `<p style="color: #f87171;">Error loading data.<br/>${error.message}</p>`;
+            }
+        }
+        
+        function populateScene(data) {
+            const all_coords = data.map(p => [p.x, p.y, p.z]).flat();
+            const maxAbsCoord = Math.max(1, ...all_coords.map(Math.abs)); // Avoid division by zero
+            scaleFactor = 10 / maxAbsCoord;
+
+            const queryPointGeometry = new THREE.IcosahedronGeometry(0.15, 0);
+            const queryPointMaterial = new THREE.MeshStandardMaterial({ 
+                color: 0xFFD700,
+                emissive: 0xcc9900,
+                flatShading: true,
+                metalness: 0.5,
+                roughness: 0.4
+            });
+
+            const galleryPointGeometry = new THREE.SphereGeometry(0.05, 16, 16);
+
+            data.forEach(point => {
+                let mesh;
+                if (point.type === 'query') {
+                    mesh = new THREE.Mesh(queryPointGeometry, queryPointMaterial);
+                } else {
+                    const hash = point.label.split('').reduce((a, b) => { a = ((a << 5) - a) + b.charCodeAt(0); return a & a; }, 0);
+                    const color = new THREE.Color().setHSL(Math.abs(hash) % 360 / 360, 0.7, 0.6);
+                    const material = new THREE.MeshStandardMaterial({ color: color, roughness: 0.8 });
+                    mesh = new THREE.Mesh(galleryPointGeometry, material);
+                }
+                
+                mesh.position.set(point.x * scaleFactor, point.y * scaleFactor, point.z * scaleFactor);
+                mesh.userData = { label: point.label, type: point.type };
+                
+                scene.add(mesh);
+                objects.push(mesh);
+            });
+        }
+
+        function init() {
+            scene = new THREE.Scene();
+            scene.background = new THREE.Color(0x111827);
+            scene.fog = new THREE.Fog(0x111827, 20, 40);
+
+            camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
+            camera.position.set(0, 5, 15);
+
+            renderer = new THREE.WebGLRenderer({ antialias: true });
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            document.body.appendChild(renderer.domElement);
+
+            controls = new THREE.OrbitControls(camera, renderer.domElement);
+            controls.enableDamping = true;
+            controls.dampingFactor = 0.05;
+            controls.minDistance = 2;
+            controls.maxDistance = 50;
+
+            const ambientLight = new THREE.AmbientLight(0xffffff, 0.5);
+            scene.add(ambientLight);
+            const directionalLight = new THREE.DirectionalLight(0xffffff, 0.8);
+            directionalLight.position.set(5, 10, 7.5);
+            scene.add(directionalLight);
+
+            raycaster = new THREE.Raycaster();
+            mouse = new THREE.Vector2();
+
+            window.addEventListener('resize', onWindowResize);
+            document.addEventListener('mousemove', onMouseMove);
+        }
+
+        function onWindowResize() {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        }
+
+        function onMouseMove(event) {
+            mouse.x = (event.clientX / window.innerWidth) * 2 - 1;
+            mouse.y = - (event.clientY / window.innerHeight) * 2 + 1;
+            tooltip.style.left = (event.clientX + 15) + 'px';
+            tooltip.style.top = (event.clientY + 15) + 'px';
+        }
+
+        function updateTooltip() {
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(objects);
+
+            if (intersects.length > 0) {
+                if (intersected !== intersects[0].object) {
+                    intersected = intersects[0].object;
+                    tooltip.style.display = 'block';
+                    tooltip.textContent = `Label: ${intersected.userData.label}`;
+                }
+            } else {
+                intersected = null;
+                tooltip.style.display = 'none';
+            }
+        }
+
+        function animate() {
+            requestAnimationFrame(animate);
+            controls.update();
+            updateTooltip();
+            renderer.render(scene, camera);
+        }
+
+        main();
+    </script>
+</body>
+</html>

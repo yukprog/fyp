@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ancient Script Classification - Dictionary</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style_dict.css') }}">
+    <script src="{{ url_for('static', filename='js/dictjs.js') }}"></script>
+</head>
+<body class="tailwind-configured bg-white">
+    <!-- NAVBAR (Flask Jinja2) -->
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-screen-2xl mx-auto px-8 py-5 flex items-center justify-center">
+            <div class="flex items-center gap-x-10 text-lg font-medium">
+                <a href="{{ url_for('index') }}" class="nav-link text-gray-700 hover:text-gray-900">Performance</a>
+                <a href="{{ url_for('dictionary') }}" class="nav-link active text-gray-900">Dictionary</a>
+                <a href="{{ url_for('model') }}" class="nav-link text-gray-700 hover:text-gray-900">Model</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <div class="max-w-screen-2xl mx-auto px-8 pt-16 pb-8">
+        <h1 class="heading-font text-[64px] leading-none font-bold text-gray-900 tracking-[-2px]">Dictionary</h1>
+        <p class="mt-4 text-xl text-gray-600 max-w-2xl">
+            This page is providing information about the data samples used throughout the training.
+        </p>
+
+        <!-- Search Bar -->
+        <div class="mt-10 max-w-2xl">
+            <div class="relative">
+                <input 
+                    id="search-input"
+                    type="text" 
+                    placeholder="Search by ID, dataset or keyword..."
+                    class="w-full bg-white border border-gray-300 focus:border-gray-900 rounded-3xl py-5 pl-12 pr-6 text-lg outline-none shadow-sm">
+                <div class="absolute left-6 top-1/2 -translate-y-1/2 text-gray-400">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 01-14 0 7 7 0 0114 0z" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCROLLABLE 5-COLUMN GRID -->
+    <div class="max-w-screen-2xl mx-auto px-8 pb-16">
+        <div id="grid-container" 
+             class="scroll-container grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 max-h-[640px] overflow-y-auto pr-4">
+            <!-- Populated by JavaScript -->
+        </div>
+    </div>
+        <div id="no-results" class="hidden text-center py-16">
+            <p class="text-xl text-gray-500">No samples found for your search.</p>
+        </div>
+
+        <div id="pagination-controls" class="flex justify-center items-center space-x-4 mt-12">
+            <!-- Pagination buttons will be inserted here -->
+        </div>
+
+    <div id="modal-container" class="hidden fixed inset-0 bg-black bg-opacity-70 z-50 flex justify-center items-center p-4">
+        <!-- Modal Content -->
+        <div id="modal-content" class="bg-white rounded-lg shadow-2xl w-full max-w-4xl max-h-full overflow-y-auto relative">
+            <!-- Close Button -->
+            <button id="modal-close-button" class="absolute top-4 right-4 text-gray-500 hover:text-gray-800">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+
+            <div class="p-6 md:p-8">
+                <!-- Modal Header -->
+                <div class="mb-6">
+                    <h3 id="modal-id" class="text-2xl font-bold text-gray-900"></h3>
+                    <p id="modal-dataset" class="text-md text-gray-600"></p>
+                </div>
+
+                <!-- Modal Body (Image Grid) -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Original Image -->
+                    <div>
+                        <h4 class="font-semibold text-lg mb-2 text-center">Original Image</h4>
+                        <div class="bg-gray-100 rounded-lg border">
+                            <img id="modal-img" src="" alt="Original Sample Image" class="w-full h-auto object-contain rounded-lg">
+                        </div>
+                    </div>
+                    <!-- Skeletonized Image -->
+                    <div>
+                        <h4 class="font-semibold text-lg mb-2 text-center">Skeletonized Image</h4>
+                        <div class="bg-gray-100 rounded-lg border">
+                            <img id="modal-skeleton-img" src="" alt="Skeletonized Sample Image" class="w-full h-auto object-contain rounded-lg">
+                        </div>
+                        <div id="modal-skeleton-placeholder" class="hidden items-center justify-center h-full text-gray-500">
+                            Skeleton image not available.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        const samples = {{ samples|tojson }};
+    </script>
+    
+    
+</body>
+</html>

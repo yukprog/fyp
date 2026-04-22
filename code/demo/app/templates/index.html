@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ancient Script Classification - Performance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style_index.css') }}">
+    <script src="{{ url_for('static', filename='js/indexjs.js') }}"></script>
+
+</head>
+<body class="tailwind-configured">
+
+    <!-- NAVBAR (Flask-ready with url_for) -->
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-screen-2xl mx-auto px-8 py-5 flex items-center justify-center">
+            <div class="flex items-center gap-x-10 text-lg font-medium">
+                <a href="{{ url_for('index') }}" class="nav-link text-gray-700 hover:text-gray-900">Performance</a>
+                <a href="{{ url_for('dictionary') }}" class="nav-link text-gray-700 hover:text-gray-900">Dictionary</a>
+                <a href="{{ url_for('model') }}" class="nav-link text-gray-700 hover:text-gray-900">Model</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="max-w-screen-2xl mx-auto px-8 pt-16 pb-12">
+        <div class="max-w-5xl mx-auto text-left">
+            <h1 class="heading-font text-[64px] leading-[1.05] font-bold text-gray-900 tracking-[-2px]">
+                Ancient Script Classification: Comparative Analysis of Sumerian Cuneiform and Early Chinese Characters
+            </h1>
+            <p class="mt-8 text-xl text-gray-600 max-w-3xl">
+                This website is providing details about the performance of the proposed model, i.e., Visual-Structural Symmetric Cross-Attention Model (VSSCAM), the datasets, and the demo of the model.
+            </p>
+        </div>
+
+        <div class="hero-image-container mt-16 rounded-3xl overflow-hidden bg-white mx-auto max-w-5xl">
+            <img id="hero-tablet" 
+                 src="static\img\web_photo\Shang_Tortoise_Plastron_Oracle_Bone_(10197453813).jpg" 
+                 alt="Sumerian Cuneiform Tablet"
+                 class="w-full h-full object-cover">
+        </div>
+        <div class="max-w-5xl mx-auto px-8 text-right">
+            <a rel="nofollow" class="external text" href="https://www.flickr.com/people/101561334@N08">Gary Todd</a> from Xinzheng, China - <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/101561334@N08/10197453813/">Shang Tortoise Plastron Oracle Bone</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" title="Creative Commons Zero, Public Domain Dedication">CC0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=103252572">Link</a>
+        </div>
+    </header>
+
+    <!-- CLOSED-SET PERFORMANCE SECTION -->
+    <section id="performance" class="bg-gray-100 py-20">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <h2 class="section-header text-center mb-16">Closed-set Performance</h2>
+            
+            <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-end justify-center gap-x-16 gap-y-12">
+                <!-- Test Accuracy block -->
+                <div class="metric-block text-center flex-1">
+                    <div class="flex items-baseline justify-center gap-x-4">
+                        <div id="accuracy-value" class="metric-number">95.64%</div>
+                        <button class="arrow-btn" data-graph="accuracy-graph">&gt;</button>
+                    </div>
+                    <p class="text-3xl font-semibold text-gray-900 mt-3">k-NN Test Classification Accuracy</p>
+                    <p class="mt-8 text-gray-600 max-w-xs mx-auto">
+                        k-NN Classification Accuracy (k=5) is the most straightforward metrics in evaluating the metrics-learning model's generalization capabilities.<br>
+                        Not only does VSSCAM outperform the visual-only and structural-only baselines, but it also surpasses other models with the same architecture but with different fusion techniques.   
+                    </p>
+                    
+                    <div id="accuracy-graph" class="graph-slide bg-white rounded-3xl p-8 shadow-sm top-[260px]">
+                        <h4 class="font-semibold text-gray-900 text-center mb-8">Baseline Comparison — Test Classification Accuracy</h4>
+                        <div id="accuracy-bars" class="space-y-7"></div>
+                    </div>
+                </div>
+
+                <!-- F1-score block -->
+                <div class="metric-block text-center flex-1">
+                    <div class="flex items-baseline justify-center gap-x-4">
+                        <div id="f1-value" class="metric-number">0.909</div>
+                        <button class="arrow-btn" data-graph="f1-graph">&gt;</button>
+                    </div>
+                    <p class="text-3xl font-semibold text-gray-900 mt-3">Macro Avg F1-score</p>
+                    <p class="mt-8 text-gray-600 max-w-xs mx-auto">
+                        F1-score provides a more balanced evaluation metrics for classification model. It balances the flase positives and false negatives.<br>
+Similar to Test Classification Accuracy, VSSCAM also outperform other models, including the visual baselines and structural baselines, in terms of F1-score. 
+                    </p>
+                    
+                    <div id="f1-graph" class="graph-slide bg-white rounded-3xl p-8 shadow-sm top-[260px]">
+                        <h4 class="font-semibold text-gray-900 text-center mb-8">Baseline Comparison — F1-score</h4>
+                        <div id="f1-bars" class="space-y-7"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OPEN-SET PERFORMANCE SECTION -->
+    <section class="bg-gray-100 py-20 border-t border-gray-200">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <h2 class="section-header text-center mb-16">Open-set Performance</h2>
+            
+            <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-x-16">
+                <div class="space-y-16">
+                    <div>
+                        <h3 class="text-3xl font-semibold text-gray-900 mb-4">Area under the PR curve</h3>
+                        <p class="text-gray-600 text-lg leading-relaxed">This metrics focuses purely on the accuracy of predicting the minority class, preventing the effect from highly imbalanced dataset, where the positive class is rare. <br> 
+The AUPRC for VSSCAM is <b>0.9815</b>. 
+                        </p>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-semibold text-gray-900 mb-4">Open-Set Handling</h3>
+                        <p class="text-gray-600 text-lg leading-relaxed">VSSCAM achieves <b>89.02%</b> classification accuracy under the rejection threshold of <b>0.91</b>.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-semibold text-gray-900 mb-4">Expected Calibration Error</h3>
+                        <p class="text-gray-600 text-lg leading-relaxed">The model achieves an expected calibration error of <b>0.0741</b>, indicating a excellent level of miscalibration.</p>
+                    </div>
+                </div>
+
+                <div class="space-y-16 pt-2">
+                    <div class="h-20"></div>
+                    <div class="flex justify-end">
+                        <div class="flex items-center gap-x-6">
+                            <div id="open-set-value" class="metric-number text-7xl">0.91</div>
+                            <div class="text-7xl font-light text-gray-400">&gt;</div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-end">
+                        <div class="max-w-xs text-right">
+                            <h3 class="text-3xl font-semibold text-gray-900 mb-4">Rejection Threshold</h3>
+                            <p class="text-gray-600 text-lg leading-relaxed">This is the optimal rejection thresold toward the unseen dataset.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODEL ARCHITECTURE SECTION -->
+    <section id="model" class="bg-[#e5e5e5] py-20">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <h2 class="section-header text-center mb-16">Model Architecture</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 max-w-6xl mx-auto">
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm">
+                    <div class="bg-gray-100">
+                        <img src="static\img\web_photo\hybrid_ssn_model.png" alt="Model Architecture Component 1" class="aspect-video zoomable-image cursor-zoom-in w-full h-full object-cover">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Visual Branch --- Hybrid SSN</h3>
+                        <p class="text-gray-600">The graph is the computational graph for Hybrid SSN. It is just for people who are interested in the computational design.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm">
+                    <div class="bg-gray-100">
+                        <img src="static\img\web_photo\structural_gnn_v2_model.png" alt="Model Architecture Component 2" class="aspect-video zoomable-image cursor-zoom-in w-full h-full object-cover">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Structural Branch --- GNN</h3>
+                        <p class="text-gray-600">The graph is the computational graph for GNN. It is just for people who are interested in the computational design.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm">
+                    <div class="bg-gray-100">
+                        <img src="static\img\web_photo\symmetric_cross_attention_fusion_model.png" alt="Model Architecture Component 2" class="aspect-video zoomable-image cursor-zoom-in w-full h-full object-cover">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">VSSCAM</h3>
+                        <p class="text-gray-600">The graph is the computational graph for VSSCAM. It is just for people who are interested in the computational design.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white py-12 border-t">
+        <div class="max-w-screen-2xl mx-auto px-8 text-sm text-gray-400 flex flex-col md:flex-row justify-between items-center gap-y-4">
+            <p>© 2026 Ancient Script Classification Project • Built from Figma Export</p>
+            <div class="flex gap-x-8">
+                <a href="#" class="hover:text-gray-600">Report</a>
+                <a href="#" class="hover:text-gray-600">Datasets</a>
+                <a href="#" class="hover:text-gray-600">Contact</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

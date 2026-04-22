@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Model - Ancient Script Classification</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style_model.css') }}">
+    <script src="{{ url_for('static', filename='js/modeljs.js') }}"></script>
+</head>
+<body class="tailwind-configured bg-white">
+
+    <!-- NAVBAR -->
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-screen-2xl mx-auto px-8 py-5 flex items-center justify-center">
+            <div class="flex items-center gap-x-10 text-lg font-medium">
+                <a href="{{ url_for('index') }}" class="nav-link text-gray-700 hover:text-gray-900">Performance</a>
+                <a href="{{ url_for('dictionary') }}" class="nav-link text-gray-700 hover:text-gray-900">Dictionary</a>
+                <a href="{{ url_for('model') }}" class="nav-link active text-gray-900">Model</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <div class="max-w-screen-2xl mx-auto px-8 pt-16 pb-8">
+        <h1 class="heading-font text-[64px] leading-none font-bold text-gray-900 tracking-[-2px]">Model</h1>
+        <p class="mt-4 text-xl text-gray-600 max-w-2xl">
+            This page is providing trials of the proposed model.
+        </p>
+    </div>
+
+    <!-- MODEL TRIAL SECTION -->
+    <div class="max-w-screen-2xl mx-auto px-8 pb-20">
+        <div id="model-container" class="bg-white border border-gray-200 rounded-3xl shadow-sm p-10 min-h-[620px] flex items-center justify-center transition-all duration-700">
+
+            <!-- INITIAL STATE -->
+            <div id="centered-preview" class="flex flex-col items-center w-full max-w-md">
+                <div class="canvas-square w-80 h-80 bg-white flex items-center justify-center overflow-hidden rounded-3xl border-4 border-gray-900 shadow-2xl shadow-gray-900/30">
+                    <canvas id="drawing-board" width="320" height="320" class="cursor-crosshair"></canvas>
+                </div>
+                
+                <div class="flex items-center justify-between w-full max-w-[340px] mt-8">
+                    <button onclick="clearCanvas()" 
+                            class="flex items-center justify-center w-14 h-14 rounded-2xl border border-gray-300 hover:border-gray-900 hover:text-gray-900 text-gray-400 text-3xl">↺</button>
+                    
+                    <button onclick="handlePrediction()" 
+                            id="predict-btn"
+                            class="flex items-center justify-center w-14 h-14 bg-gray-900 text-white rounded-2xl hover:bg-black text-3xl">▶</button>
+
+                    <div id="progress-container" class="flex-1 ml-6 hidden">
+                        <p id="progress-text" class="text-xs text-gray-500 mb-1 text-right">Predicting...</p>
+                        <div class="progress-bar-background">
+                            <div id="progress-bar"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RESULTS PANEL -->
+            <div id="results-panel" class="hidden w-full">
+                <div class="grid grid-cols-12 gap-8 items-center">
+                    <!-- Left: Shifted canvas + buttons + full-width progress -->
+                    <div class="col-span-12 lg:col-span-7">
+                        <div class="canvas-square w-80 h-80 bg-white flex items-center justify-center overflow-hidden rounded-3xl border-4 border-gray-900 shadow-2xl shadow-gray-900/30 mx-auto lg:mx-0">
+                            <canvas id="shifted-canvas" width="320" height="320"></canvas>
+                        </div>
+
+                        <div class="flex items-center justify-between w-full max-w-[680px] mt-8 mx-auto lg:mx-0">
+                            <button onclick="clearCanvas()" 
+                                    class="flex items-center justify-center w-14 h-14 rounded-2xl border border-gray-300 hover:border-gray-900 hover:text-gray-900 text-gray-400 text-3xl">↺</button>
+                            
+                            <button onclick="handlePrediction()" 
+                                    id="predict-btn-again"
+                                    class="flex items-center justify-center mx-8 w-14 h-14 bg-gray-900 text-white rounded-2xl hover:bg-black text-3xl">▶</button>
+
+                            <!-- Progress bar now spans the remaining space -->
+                            <div id="progress-container-results" class="flex-1 ml-6 hidden">
+                                <p id="progress-text-results" class="text-xs text-gray-500 mb-1 text-right">Predicting...</p>
+                                <div class="progress-bar-background">
+                                    <div id="progress-bar-results"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Top-5 Predictions -->
+                    <div class="col-span-12 lg:col-span-5">
+                        <h3 class="font-semibold text-xl mb-6 text-gray-900">Top-5 Predictions</h3>
+                        <div id="confidence-list" class="space-y-5"></div>
+                    </div>
+                </div>
+
+                <!-- Embedding Space Button -->
+                <div class="flex justify-end mt-10">
+                    <button onclick="showEmbeddingSpace()" 
+                            class="px-8 py-4 bg-gray-900 text-white rounded-3xl flex items-center gap-x-3 text-sm font-semibold hover:bg-black">
+                        See Embedding Space <span class="text-xl">→</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

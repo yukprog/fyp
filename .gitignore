@@ -1,0 +1,38 @@
+# Python virtual environment
+venv/
+/venv/
+env/
+/env/
+ancient-scripts/
+/.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Datasets - NEVER track raw data
+data/
+
+reports/
+
+reproducibility/
+
+# Trained models
+models/
+*.pth
+*.pt
+*.h5
+*.onnx
+
+# Log files and reports
+*.log
+*.docx
+*.pdf
+
+# OS-specific files
+.DS_Store
+Thumbs.db

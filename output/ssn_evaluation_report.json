@@ -1,0 +1,1417 @@
+{
+    "model_name": "ssn",
+    "performance_summary": {
+        "accuracy": "94.02%",
+        "precision": "0.8998",
+        "recall": "0.9908",
+        "f1_score": "0.9431",
+        "true_positives": 13090,
+        "true_negatives": 11754,
+        "false_positives": 1458,
+        "false_negatives": 122
+    },
+    "false_positives_sample": [
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\5(N35)\\5(N35)_aug_14.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\URI2\\URI2_aug_8.jpg",
+            "label": 0.0,
+            "model_metric": "0.9679",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\4(N04)\\4(N04)_aug_5.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\9(N19)\\9(N19)_aug_10.jpg",
+            "label": 0.0,
+            "model_metric": "0.9674",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\NA~a\\NA~a_aug_1.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU642\\ZATU642_aug_2.jpg",
+            "label": 0.0,
+            "model_metric": "0.9701",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\GU\\GU_aug_10.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\1(N04)\\1(N04).jpg",
+            "label": 0.0,
+            "model_metric": "0.9714",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1311\\H_1311_60398_18.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1099b\\H_1099_61222_10.png",
+            "label": 0.0,
+            "model_metric": "0.9600",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\GIR2~a\\GIR2~a_aug_3.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\LAK050\\LAK050_aug_6.jpg",
+            "label": 0.0,
+            "model_metric": "0.9748",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\2(LAGAB~a)\\2(LAGAB~a)_aug_13.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\IN~b\\IN~b_aug_10.jpg",
+            "label": 0.0,
+            "model_metric": "0.9708",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1432b\\H_1432_610B1_12_aug_0.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1338a\\G_1338_\u7532\u9aa8\u6587.png",
+            "label": 0.0,
+            "model_metric": "0.9540",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\NIGIN\\NIGIN_aug_13.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\1(N05)\\1(N05)_aug_1.jpg",
+            "label": 0.0,
+            "model_metric": "0.9663",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\UD5~b\\UD5~b_aug_6.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\DU@g\\DU@g_aug_4.jpg",
+            "label": 0.0,
+            "model_metric": "0.9695",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\LAM~c\\LAM~c_aug_13.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\IB~a\\IB~a_aug_9.jpg",
+            "label": 0.0,
+            "model_metric": "0.9665",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1089\\Y_1089_60C5E.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1634b\\H_1634_6094D_11.png",
+            "label": 0.0,
+            "model_metric": "0.9558",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\KID~e\\KID~e_aug_6.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\1(N30~a)\\1(N30~a)_aug_6.jpg",
+            "label": 0.0,
+            "model_metric": "0.9679",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\LAK172\\LAK172_aug_8.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\NIM~b2\\NIM~b2_aug_14.jpg",
+            "label": 0.0,
+            "model_metric": "0.9658",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0850\\H_0850_60522_18.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1017\\H_1017_60672_4.png",
+            "label": 0.0,
+            "model_metric": "0.9521",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\4(N05)\\4(N05)_aug_12.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\8(N01@f)\\8(N01@f)_aug_2.jpg",
+            "label": 0.0,
+            "model_metric": "0.9759",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\AL\\AL_aug_13.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\MUN~a1\\MUN~a1_aug_6.jpg",
+            "label": 0.0,
+            "model_metric": "0.9691",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0308\\L_0308_438_aug_12.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0641\\G_0641_\u7e8c5.5.3(\u7532).png",
+            "label": 0.0,
+            "model_metric": "0.9537",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\6(N14@f)\\6(N14@f)_aug_4.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU668\\ZATU668_aug_12.jpg",
+            "label": 0.0,
+            "model_metric": "0.9672",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\SZAKIR~c\\SZAKIR~c_aug_13.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU680~a2\\ZATU680~a2_aug_9.jpg",
+            "label": 0.0,
+            "model_metric": "0.9637",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU680~e\\ZATU680~e_aug_10.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ADDA\\ADDA_aug_5.jpg",
+            "label": 0.0,
+            "model_metric": "0.9739",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU694~b\\ZATU694~b_aug_0.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\DI\\DI_aug_8.jpg",
+            "label": 0.0,
+            "model_metric": "0.9725",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\AD~a\\AD~a.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\1(N02)\\1(N02)_aug_2.jpg",
+            "label": 0.0,
+            "model_metric": "0.9689",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\DARA4~c5\\DARA4~c5_aug_6.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\AD~b\\AD~b_aug_4.jpg",
+            "label": 0.0,
+            "model_metric": "0.9706",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\3(N21)\\3(N21)_aug_2.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\NIGIN\\NIGIN_aug_0.jpg",
+            "label": 0.0,
+            "model_metric": "0.9635",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\3(N45@f)\\3(N45@f)_aug_10.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\DA~c\\DA~c_aug_3.jpg",
+            "label": 0.0,
+            "model_metric": "0.9663",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\NANSZE~b\\NANSZE~b_aug_1.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\MUD3~a@g\\MUD3~a@g.jpg",
+            "label": 0.0,
+            "model_metric": "0.9757",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1047\\G_1047_\u5be7\u6eec1.250\u540835258.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1049\\H_1049_6085A_16.png",
+            "label": 0.0,
+            "model_metric": "0.9691",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU835\\ZATU835_aug_8.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\LA~b\\LA~b_aug_9.jpg",
+            "label": 0.0,
+            "model_metric": "0.9758",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1702\\G_1702_\u7532807\u540827995\u7121\u540d\u7d44_aug_6.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1185\\H_1185_60A1D_7.png",
+            "label": 0.0,
+            "model_metric": "0.9632",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1141\\H_1141_60355_2.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1467\\L_1467_4290_aug_2.jpg",
+            "label": 0.0,
+            "model_metric": "0.9641",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\BAD3~b1\\BAD3~b1_aug_2.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\BUR~c\\BUR~c_aug_11.jpg",
+            "label": 0.0,
+            "model_metric": "0.9710",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\1(N60)\\1(N60)_aug_13.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\TUG2~b\\TUG2~b_aug_11.jpg",
+            "label": 0.0,
+            "model_metric": "0.9661",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0916\\G_0916_\u7532573\u540829155.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0915\\H_0915_6020C_9.png",
+            "label": 0.0,
+            "model_metric": "0.9681",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\TAG~a2\\TAG~a2_aug_10.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\3(N39~a)\\3(N39~a)_aug_10.jpg",
+            "label": 0.0,
+            "model_metric": "0.9697",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0864\\Y_0864_607D4.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0614b\\X_0614_3737_4.png",
+            "label": 0.0,
+            "model_metric": "0.9624",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1324c\\X_1324_2809_4.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\2(N34)\\2(N34)_aug_3.jpg",
+            "label": 0.0,
+            "model_metric": "0.9509",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0130\\H_0130_60101_9.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0379a\\H_0379_6010A_2.png",
+            "label": 0.0,
+            "model_metric": "0.9641",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1004\\H_1004_609ED_10.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0878\\H_0878_6078F_3.png",
+            "label": 0.0,
+            "model_metric": "0.9605",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0412\\H_0412_61480_10.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0117\\X_0118_2366_3.png",
+            "label": 0.0,
+            "model_metric": "0.9640",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\TA~d\\TA~d_aug_10.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\GUN3~b\\GUN3~b_aug_2.jpg",
+            "label": 0.0,
+            "model_metric": "0.9689",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\GIR3@g~c\\GIR3@g~c_aug_5.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\LAK777\\LAK777_aug_4.jpg",
+            "label": 0.0,
+            "model_metric": "0.9690",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\U2~c\\U2~c_aug_6.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\LAHTAN2\\LAHTAN2_aug_0.jpg",
+            "label": 0.0,
+            "model_metric": "0.9656",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0744\\H_0744_60EAA_3.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0850\\H_0850_60522_17.png",
+            "label": 0.0,
+            "model_metric": "0.9605",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\DI\\DI_aug_2.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\GUKKAL~a\\GUKKAL~a_aug_8.jpg",
+            "label": 0.0,
+            "model_metric": "0.9720",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1455a\\H_1455_6000F_20.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1157b\\H_1157_60CA6_10.png",
+            "label": 0.0,
+            "model_metric": "0.9625",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\SZU\\SZU_aug_3.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZI~a\\ZI~a_aug_12.jpg",
+            "label": 0.0,
+            "model_metric": "0.9700",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\NI2\\NI2.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\5(N05)\\5(N05)_aug_4.jpg",
+            "label": 0.0,
+            "model_metric": "0.9701",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0185\\L_0185_9402_aug_15.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1741\\X_1741_4718_3_aug_4.png",
+            "label": 0.0,
+            "model_metric": "0.9592",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\MUD3~a\\MUD3~a_aug_1.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\E2~b\\E2~b_aug_2.jpg",
+            "label": 0.0,
+            "model_metric": "0.9668",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1366a\\H_1366_608FC_9.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1123b\\H_1123_6091F_3.png",
+            "label": 0.0,
+            "model_metric": "0.9623",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\RI8~b\\RI8~b_aug_5.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\KUR~a\\KUR~a_aug_1.jpg",
+            "label": 0.0,
+            "model_metric": "0.9710",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\NIM~b3\\NIM~b3_aug_4.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\GISZ~x\\GISZ~x_aug_4.jpg",
+            "label": 0.0,
+            "model_metric": "0.9700",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\NUNUZ~a1\\NUNUZ~a1_aug_0.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\LAK050\\LAK050_aug_6.jpg",
+            "label": 0.0,
+            "model_metric": "0.9687",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\KAD4~c2\\KAD4~c2_aug_10.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\NERGAL~x\\NERGAL~x_aug_13.jpg",
+            "label": 0.0,
+            "model_metric": "0.9719",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\3(N19@f)\\3(N19@f)_aug_11.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\MIR~b\\MIR~b_aug_7.jpg",
+            "label": 0.0,
+            "model_metric": "0.9715",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\2(N49)\\2(N49)_aug_11.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\2(N45@f)\\2(N45@f)_aug_10.jpg",
+            "label": 0.0,
+            "model_metric": "0.9575",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\DU6~a\\DU6~a_aug_7.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\DARA4~c2\\DARA4~c2_aug_10.jpg",
+            "label": 0.0,
+            "model_metric": "0.9722",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\4(N21)\\4(N21)_aug_4.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\BAHAR2~b\\BAHAR2~b_aug_0.jpg",
+            "label": 0.0,
+            "model_metric": "0.9718",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1423a\\X_1423_4408_3.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1155b\\Y_1155_6170D.jpg",
+            "label": 0.0,
+            "model_metric": "0.9638",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\LISZ\\LISZ_aug_9.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU644~b\\ZATU644~b_aug_1.jpg",
+            "label": 0.0,
+            "model_metric": "0.9727",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\GIR3~a\\GIR3~a_aug_5.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU773~a\\ZATU773~a_aug_11.jpg",
+            "label": 0.0,
+            "model_metric": "0.9681",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0291a\\H_0291_6019F_6.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1146\\H_1146_60316_16.png",
+            "label": 0.0,
+            "model_metric": "0.9598",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\TUN3~a\\TUN3~a_aug_11.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU623\\ZATU623_aug_11.jpg",
+            "label": 0.0,
+            "model_metric": "0.9679",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\NAGA~b\\NAGA~b_aug_7.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU626~a\\ZATU626~a_aug_12.jpg",
+            "label": 0.0,
+            "model_metric": "0.9651",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1425b\\L_1425_3816.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1495a\\H_1495_60480_12.png",
+            "label": 0.0,
+            "model_metric": "0.9605",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0099b\\X_0099_3060_2.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0854\\L_0854_6195_aug_1.jpg",
+            "label": 0.0,
+            "model_metric": "0.9551",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0843\\H_0843_61163_6.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1246a\\H_1246_6041B_19.png",
+            "label": 0.0,
+            "model_metric": "0.9566",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1140b\\H_1140_61452_19.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0117\\H_0117_61319_10.png",
+            "label": 0.0,
+            "model_metric": "0.9601",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1226b\\L_1226_13793_aug_10.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1043b\\H_1043_613A7_11.png",
+            "label": 0.0,
+            "model_metric": "0.9634",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\MASZ2@g\\MASZ2@g_aug_13.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU676~a\\ZATU676~a_aug_14.jpg",
+            "label": 0.0,
+            "model_metric": "0.9666",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU648\\ZATU648_aug_9.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\KAL~b1\\KAL~b1.jpg",
+            "label": 0.0,
+            "model_metric": "0.9661",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\EN@g~a\\EN@g~a.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\GIBIL6\\GIBIL6_aug_8.jpg",
+            "label": 0.0,
+            "model_metric": "0.9701",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0106_0107\\H_0107_6132B_15.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0226b\\G_0226_\u67971.23.16\u5408449\u8cd3\u7d44_aug_2.png",
+            "label": 0.0,
+            "model_metric": "0.9627",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU737\\ZATU737_aug_9.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\TUM~a\\TUM~a_aug_13.jpg",
+            "label": 0.0,
+            "model_metric": "0.9685",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\GAL~a\\GAL~a_aug_6.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\1(N35)\\1(N35)_aug_13.jpg",
+            "label": 0.0,
+            "model_metric": "0.9707",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\TU~c\\TU~c_aug_8.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\LAL2~b\\LAL2~b_aug_12.jpg",
+            "label": 0.0,
+            "model_metric": "0.9668",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\KU6~a\\KU6~a_aug_7.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1122\\L_1122_5261_aug_8.jpg",
+            "label": 0.0,
+            "model_metric": "0.9639",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\E2~a\\E2~a_aug_5.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\5(N01)\\5(N01)_aug_5.jpg",
+            "label": 0.0,
+            "model_metric": "0.9694",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1334\\X_1334_219_1_aug_13.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1772\\L_1772_1533_aug_1.jpg",
+            "label": 0.0,
+            "model_metric": "0.9618",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\2(N42~a)\\2(N42~a)_aug_5.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\4(N39~a)\\4(N39~a)_aug_11.jpg",
+            "label": 0.0,
+            "model_metric": "0.9682",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\UMBIN~c\\UMBIN~c_aug_8.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\SZITA~b3\\SZITA~b3_aug_10.jpg",
+            "label": 0.0,
+            "model_metric": "0.9654",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0663b\\X_0663_2389_4.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1099b\\H_1099_61222_3.png",
+            "label": 0.0,
+            "model_metric": "0.9658",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0548\\X_0548_3550_4_aug_6.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0688\\X_0688_4932_1_aug_14.png",
+            "label": 0.0,
+            "model_metric": "0.9529",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0400b\\H_0400_601E6_5.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1279a\\H_1279_6038C_1.png",
+            "label": 0.0,
+            "model_metric": "0.9627",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU821\\ZATU821.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ABZU\\ABZU_aug_12.jpg",
+            "label": 0.0,
+            "model_metric": "0.9756",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\SZUR2~b\\SZUR2~b_aug_13.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\IN~d\\IN~d_aug_7.jpg",
+            "label": 0.0,
+            "model_metric": "0.9691",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0533\\H_0533_6041D_20.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1302b\\H_1302_60AFD_2.png",
+            "label": 0.0,
+            "model_metric": "0.9641",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\SI4~a\\SI4~a_aug_10.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU797\\ZATU797_aug_12.jpg",
+            "label": 0.0,
+            "model_metric": "0.9685",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\URU~b2\\URU~b2_aug_11.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\GIR3~a\\GIR3~a_aug_3.jpg",
+            "label": 0.0,
+            "model_metric": "0.9674",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\DARA4~c4\\DARA4~c4_aug_2.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\9(N14@f)\\9(N14@f)_aug_6.jpg",
+            "label": 0.0,
+            "model_metric": "0.9650",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\TUR@g\\TUR@g_aug_0.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\BAN~a\\BAN~a_aug_2.jpg",
+            "label": 0.0,
+            "model_metric": "0.9723",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\MAR~a\\MAR~a_aug_2.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\SZU2\\SZU2_aug_8.jpg",
+            "label": 0.0,
+            "model_metric": "0.9597",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0967\\H_0967_60405_8.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0960a\\H_0960_60392_11.png",
+            "label": 0.0,
+            "model_metric": "0.9680",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0881\\G_0881_\u7532\u9aa8\u65870_aug_8.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1767\\G_1767_\u6cb3677(\u7532)_aug_4.png",
+            "label": 0.0,
+            "model_metric": "0.9663",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0501\\H_0501_60271_17.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1770d\\L_1770_8751.jpg",
+            "label": 0.0,
+            "model_metric": "0.9619",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0054\\L_0054_14394_aug_1.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1369b\\L_1369_11414.jpg",
+            "label": 0.0,
+            "model_metric": "0.9607",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZATU713\\ZATU713_aug_0.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\URI5\\URI5_aug_7.jpg",
+            "label": 0.0,
+            "model_metric": "0.9671",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1747\\X_1747_4885_1.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1150\\L_1150_12990.jpg",
+            "label": 0.0,
+            "model_metric": "0.9646",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\ZI~a_1\\ZI~a_1_aug_11.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\cuneiform_cdli\\MUSZ3~b\\MUSZ3~b_aug_11.jpg",
+            "label": 0.0,
+            "model_metric": "0.9644",
+            "threshold": "0.9500"
+        }
+    ],
+    "false_negatives_sample": [
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1283\\X_1283_5437_4_aug_2.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1283\\X_1283_5437_3.png",
+            "label": 1.0,
+            "model_metric": "0.7170",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1247b\\X_1247_3702_2.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1247b\\G_1247_\u7532\u9aa8\u65870_aug_1.png",
+            "label": 1.0,
+            "model_metric": "0.8687",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1646\\L_1646_3886_aug_15.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1646\\L_1646_3701_aug_13.jpg",
+            "label": 1.0,
+            "model_metric": "0.2199",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0971\\L_0971_8283.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0971\\L_0971_5040.jpg",
+            "label": 1.0,
+            "model_metric": "0.2370",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0583a\\X_0583_4015_2_aug_6.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0583a\\G_0583_\u9435188.3\u54081034_aug_10.png",
+            "label": 1.0,
+            "model_metric": "0.8465",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0314\\H_0314_603A9_18.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0314\\H_0314_603A9_1.png",
+            "label": 1.0,
+            "model_metric": "0.5667",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0293a\\X_0293_4359_2_aug_7.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0293a\\X_0293_4361_4_aug_15.png",
+            "label": 1.0,
+            "model_metric": "0.9438",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0199\\H_0199_6158D_8.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0199\\G_0199_\u7cb967\u540814681\u8cd3\u7d44.png",
+            "label": 1.0,
+            "model_metric": "0.6649",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0740\\X_0740_5471_1_aug_5.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0740\\X_0740_5470_3_aug_8.png",
+            "label": 1.0,
+            "model_metric": "0.8307",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1733a\\G_1733_\u75321044(\u7532)_aug_9.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1733a\\X_1733_3367_1_aug_11.png",
+            "label": 1.0,
+            "model_metric": "0.0037",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0089c\\G_0089_\u4f5a215\u540833951.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0089c\\G_0089_\u7cb9899\u540832176\u6b77\u7d44_aug_1.png",
+            "label": 1.0,
+            "model_metric": "0.8971",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1082a\\H_1082_6140D_17.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1082a\\L_1082_10396.jpg",
+            "label": 1.0,
+            "model_metric": "0.5663",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0474b\\L_0474_7032_aug_9.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0474b\\L_0474_6331.jpg",
+            "label": 1.0,
+            "model_metric": "0.8620",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1695\\X_1695_2348_4_aug_4.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1695\\G_1695_\u646d\u7e8c2(\u7532)_aug_7.png",
+            "label": 1.0,
+            "model_metric": "0.9499",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1253\\H_1253_600FA_10.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1253\\G_1253_\u622937.8\u540833128\u7121\u540d\u7d44.png",
+            "label": 1.0,
+            "model_metric": "0.8936",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0852\\X_0852_2920_3.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0852\\X_0852_2918_2.png",
+            "label": 1.0,
+            "model_metric": "0.8477",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1366c\\G_1366_\u62fe6.13\u540810214_aug_5.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1366c\\X_1366_2427_4_aug_6.png",
+            "label": 1.0,
+            "model_metric": "0.7802",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1692a\\X_1692_4099_3_aug_10.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1692a\\X_1692_4099_2_aug_16.png",
+            "label": 1.0,
+            "model_metric": "0.9255",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0089c\\G_0089_\u7cb9899\u540832176\u6b77\u7d44.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0089c\\G_0089_\u4f5a215\u540833951.png",
+            "label": 1.0,
+            "model_metric": "0.9366",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1558d\\G_1558_\u7e8c3.22.9\u540836600.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1558d\\G_1558_\u524d2.36.1\u540837652_aug_1.png",
+            "label": 1.0,
+            "model_metric": "0.6771",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0914\\G_0914_\u7532\u9aa8\u6587.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0914\\L_0914_11259.jpg",
+            "label": 1.0,
+            "model_metric": "0.0985",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1626a\\G_1626_\u524d5.3.5\u54084826_aug_1.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1626a\\X_1626_1234_4.png",
+            "label": 1.0,
+            "model_metric": "0.5591",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0474b\\L_0474_6257.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0474b\\L_0474_7032_aug_9.jpg",
+            "label": 1.0,
+            "model_metric": "0.8845",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1513\\L_1513_2202_aug_7.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1513\\G_1513_\u7532\u9aa8\u65870.png",
+            "label": 1.0,
+            "model_metric": "0.0777",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0773b\\X_0773_3194_3.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0773b\\L_0773_5188.jpg",
+            "label": 1.0,
+            "model_metric": "0.0166",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1720\\G_1720_\u524d5.24.5\u54084799\u8cd3\u7d44.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1720\\L_1720_689.jpg",
+            "label": 1.0,
+            "model_metric": "0.0623",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1593\\G_1593_\u54089100\u8cd3\u7d44_aug_7.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1593\\L_1593_6166_aug_0.jpg",
+            "label": 1.0,
+            "model_metric": "0.9019",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1253\\X_1253_1954_1.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1253\\H_1253_600FA_11.png",
+            "label": 1.0,
+            "model_metric": "0.1778",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1412\\G_1412_\u7532\u9aa8\u65870_aug_7.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1412\\X_1412_1092_4_aug_4.png",
+            "label": 1.0,
+            "model_metric": "0.2997",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1613b\\X_1613_4492_1.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1613b\\L_1613_14870_aug_1.jpg",
+            "label": 1.0,
+            "model_metric": "0.9283",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1253\\L_1253_1348.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1253\\X_1253_1954_1.png",
+            "label": 1.0,
+            "model_metric": "0.5246",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0795c\\L_0795_8511_aug_4.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0795c\\X_0795_3276_1_aug_5.png",
+            "label": 1.0,
+            "model_metric": "0.0180",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1222a\\L_1222_5270_aug_1.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1222a\\G_1222_\u4eac\u6d254487\u540828401\u7121\u540d\u7d44_aug_11.png",
+            "label": 1.0,
+            "model_metric": "0.9221",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1021\\G_1021_\u75322858(\u7532)_aug_13.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1021\\G_1021_\u9435120.3(\u7532)_aug_9.png",
+            "label": 1.0,
+            "model_metric": "0.9017",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1648b\\L_1648_11969_aug_10.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1648b\\X_1648_4534_1.png",
+            "label": 1.0,
+            "model_metric": "0.8497",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0991\\X_0991_4988_1_aug_3.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0991\\G_0991_\u4e59282(\u7532)_aug_5.png",
+            "label": 1.0,
+            "model_metric": "0.0158",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0573a\\H_0573_604E4_0.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0573a\\H_0573_60BBE_15.png",
+            "label": 1.0,
+            "model_metric": "0.9303",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0098b\\X_0098_2222_4_aug_13.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0098b\\X_0098_2222_3_aug_5.png",
+            "label": 1.0,
+            "model_metric": "0.6181",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1238\\X_1238_5947_1.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1238\\X_1238_5949_2.png",
+            "label": 1.0,
+            "model_metric": "0.5935",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1021\\G_1021_\u9435120.3(\u7532).png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1021\\G_1021_\u75322858(\u7532)_aug_2.png",
+            "label": 1.0,
+            "model_metric": "0.6087",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1510\\X_1510_344_2_aug_3.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1510\\G_1510_\u524d6.61.2(\u7532)_aug_15.png",
+            "label": 1.0,
+            "model_metric": "0.8518",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1330a\\X_1330_2739_4.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1330a\\X_1330_2739_3.png",
+            "label": 1.0,
+            "model_metric": "0.3679",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1303\\X_1303_2133_1_aug_10.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1303\\X_1303_2133_2_aug_5.png",
+            "label": 1.0,
+            "model_metric": "0.9307",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1367a\\L_1367_15169_aug_9.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1367a\\G_1367_\u7532\u9aa8\u65870_aug_14.png",
+            "label": 1.0,
+            "model_metric": "0.8925",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0884\\G_0884_\u7532\u9aa8\u65870_aug_6.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0884\\G_0884_\u7532\u9aa8\u65872_aug_7.png",
+            "label": 1.0,
+            "model_metric": "0.0043",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0333\\G_0333_\u7532\u9aa8\u65870.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0333\\G_0333_\u7532\u9aa8\u65871_aug_15.png",
+            "label": 1.0,
+            "model_metric": "0.9414",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0314\\H_0314_603A9_8.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0314\\H_0314_603A9_18.png",
+            "label": 1.0,
+            "model_metric": "0.7800",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0911\\X_0911_1474_1_aug_0.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0911\\G_0911_\u4e598520\u540821868\u5b50\u7d44_aug_4.png",
+            "label": 1.0,
+            "model_metric": "0.9473",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1592c\\G_1592_\u4e59317\u540820961\ud840\udca4\u7d44_aug_9.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1592c\\G_1592_\u75323892\u540815011_aug_7.png",
+            "label": 1.0,
+            "model_metric": "0.6121",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1104\\X_1104_614_2_aug_10.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1104\\X_1104_614_3_aug_15.png",
+            "label": 1.0,
+            "model_metric": "0.0194",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1283\\X_1283_5437_1_aug_13.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1283\\X_1283_5437_4_aug_2.png",
+            "label": 1.0,
+            "model_metric": "0.0020",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1253\\G_1253_\u622937.8\u540833128\u7121\u540d\u7d44.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1253\\Y_1253_600FA.jpg",
+            "label": 1.0,
+            "model_metric": "0.8288",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0293a\\X_0293_4361_4_aug_15.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0293a\\X_0293_4359_2_aug_2.png",
+            "label": 1.0,
+            "model_metric": "0.9449",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0268\\H_0268_613EE_10.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0268\\H_0268_613EE_9.png",
+            "label": 1.0,
+            "model_metric": "0.1961",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1513\\L_1513_2202_aug_13.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1513\\G_1513_\u7532\u9aa8\u65871_aug_3.png",
+            "label": 1.0,
+            "model_metric": "0.0077",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1279b\\G_1279_\u660e\u85cf614.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1279b\\L_1279_6694.jpg",
+            "label": 1.0,
+            "model_metric": "0.9499",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1333b\\X_1333_204_3.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1333b\\G_1333_\u4eac\u90fd615(\u7532).png",
+            "label": 1.0,
+            "model_metric": "0.0019",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1330a\\G_1330_\u4e03T22.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1330a\\X_1330_2739_4.png",
+            "label": 1.0,
+            "model_metric": "0.9482",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1608\\X_1608_4493_1.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1608\\G_1608_\u82b1191(\u7532)_aug_10.png",
+            "label": 1.0,
+            "model_metric": "0.8551",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1339\\H_1339_60746_7.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1339\\H_1339_60746_13.png",
+            "label": 1.0,
+            "model_metric": "0.6319",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1536\\H_1536_60AE5_14.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1536\\L_1536_15057.jpg",
+            "label": 1.0,
+            "model_metric": "0.7386",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1050d\\X_1050_360_1_aug_10.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1050d\\L_1050_2011_aug_7.jpg",
+            "label": 1.0,
+            "model_metric": "0.9500",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0550b\\G_0550_\u5f8c2.2.3\u540819586_aug_5.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0550b\\G_0550_\u4eac\u6d254897\u540827812\u7121\u540d\u7d44.png",
+            "label": 1.0,
+            "model_metric": "0.5075",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1703b\\G_1703_\u75321191_aug_2.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1703b\\L_1703_1892_aug_1.jpg",
+            "label": 1.0,
+            "model_metric": "0.6078",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1247b\\G_1247_\u7532\u9aa8\u65870_aug_8.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1247b\\X_1247_3702_2.png",
+            "label": 1.0,
+            "model_metric": "0.5751",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1397a\\L_1397_11593.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1397a\\X_1397_5379_3.png",
+            "label": 1.0,
+            "model_metric": "0.8920",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1050a\\X_1050_364_2.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1050a\\L_1050_4542.jpg",
+            "label": 1.0,
+            "model_metric": "0.0022",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0583a\\G_0583_\u9435188.3\u54081034_aug_10.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0583a\\X_0583_4015_2_aug_1.png",
+            "label": 1.0,
+            "model_metric": "0.9495",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1104\\X_1104_614_3_aug_14.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1104\\X_1104_614_2_aug_0.png",
+            "label": 1.0,
+            "model_metric": "0.0106",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1579\\H_1579_60314_2.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1579\\H_1579_60315_21.png",
+            "label": 1.0,
+            "model_metric": "0.8787",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1366b\\G_1366_\u7532\u9aa8\u65871_aug_7.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1366b\\G_1366_\u4f5a671\u540821769_aug_6.png",
+            "label": 1.0,
+            "model_metric": "0.9364",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1685a\\H_1685_603DD_7.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1685a\\G_1685_\u4eac\u6d253384.png",
+            "label": 1.0,
+            "model_metric": "0.6954",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1056\\L_1056_7689_aug_1.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1056\\L_1056_6432.jpg",
+            "label": 1.0,
+            "model_metric": "0.9434",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1187\\G_1187_\u5f8c1.23.6\u540833283\u6b77\u7d44.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1187\\G_1187_\u7532\u9aa8\u65870.png",
+            "label": 1.0,
+            "model_metric": "0.4912",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0843\\G_0843_\u524d7.40.2\u54081075\u8cd3\u7d44.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0843\\X_0843_2945_1.png",
+            "label": 1.0,
+            "model_metric": "0.9389",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1150\\G_1150_\u4eac\u6d251339(\u7532).png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1150\\L_1150_13101_aug_1.jpg",
+            "label": 1.0,
+            "model_metric": "0.8247",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1424\\H_1424_608A0_11.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1424\\H_1424_608A0_6.png",
+            "label": 1.0,
+            "model_metric": "0.5855",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1513\\G_1513_\u7532\u9aa8\u65870.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1513\\L_1513_2202_aug_13.jpg",
+            "label": 1.0,
+            "model_metric": "0.0028",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1147\\L_1147_12016.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1147\\G_1147_\u4e594057(\u7532)_aug_11.png",
+            "label": 1.0,
+            "model_metric": "0.2076",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0208a\\G_0208_\u73e0244\u540835756\u9ec3\u7d44_aug_6.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0208a\\G_0208_\u7532\u9aa8\u65871.png",
+            "label": 1.0,
+            "model_metric": "0.0353",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1593\\L_1593_6166_aug_0.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1593\\G_1593_\u54089100\u8cd3\u7d44_aug_13.png",
+            "label": 1.0,
+            "model_metric": "0.8883",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0746\\X_0746_3025_1_aug_7.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0746\\X_0746_3025_2_aug_1.png",
+            "label": 1.0,
+            "model_metric": "0.5485",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1098\\X_1098_2016_1_aug_6.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1098\\X_1098_2016_2.png",
+            "label": 1.0,
+            "model_metric": "0.2168",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1201\\L_1201_2687.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1201\\X_1201_3438_1.png",
+            "label": 1.0,
+            "model_metric": "0.5369",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1458\\L_1458_14349.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1458\\X_1458_5980_3.png",
+            "label": 1.0,
+            "model_metric": "0.9262",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1646\\L_1646_3045_aug_3.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1646\\L_1646_3886_aug_15.jpg",
+            "label": 1.0,
+            "model_metric": "0.7827",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0914\\L_0914_11259.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0914\\L_0914_5889_aug_6.jpg",
+            "label": 1.0,
+            "model_metric": "0.5191",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0497\\H_0497_6024F_0.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0497\\H_0497_6024F_7.png",
+            "label": 1.0,
+            "model_metric": "0.5685",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0749a\\G_0749_\u62fe6.11\u540829405\u7121\u540d\u7d44_aug_2.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0749a\\X_0749_3760_2.png",
+            "label": 1.0,
+            "model_metric": "0.3652",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1366c\\X_1366_2427_4_aug_6.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1366c\\G_1366_\u5b58768\u540816524_aug_9.png",
+            "label": 1.0,
+            "model_metric": "0.2079",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1190\\L_1190_1811_aug_1.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1190\\G_1190_\u7532\u9aa8\u6587.png",
+            "label": 1.0,
+            "model_metric": "0.0055",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1637\\X_1637_2002_2.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1637\\X_1637_2002_1_aug_2.png",
+            "label": 1.0,
+            "model_metric": "0.7651",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1046\\G_1046_\u7532\u9aa8\u65871_aug_12.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1046\\L_1046_1356_aug_1.jpg",
+            "label": 1.0,
+            "model_metric": "0.7660",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0911\\G_0911_\u4e598520\u540821868\u5b50\u7d44_aug_4.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0911\\X_0911_1474_3_aug_9.png",
+            "label": 1.0,
+            "model_metric": "0.9358",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0616a\\H_0616_61652_15.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0616a\\H_0616_61652_1.png",
+            "label": 1.0,
+            "model_metric": "0.9225",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1098\\X_1098_2016_2_aug_11.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1098\\X_1098_2016_1_aug_6.png",
+            "label": 1.0,
+            "model_metric": "0.3219",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1481\\L_1481_8021.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1481\\L_1481_3668_aug_8.jpg",
+            "label": 1.0,
+            "model_metric": "0.9497",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1510\\G_1510_\u524d6.61.2(\u7532)_aug_15.png",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1510\\X_1510_344_2_aug_6.png",
+            "label": 1.0,
+            "model_metric": "0.1161",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0773b\\L_0773_5188.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\0773b\\G_0773_\u5b582319\u540838285.png",
+            "label": 1.0,
+            "model_metric": "0.0158",
+            "threshold": "0.9500"
+        },
+        {
+            "img1_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1108\\L_1108_358_aug_4.jpg",
+            "img2_path": "C:\\Users\\whyuk2\\FYP\\data\\processed\\jgw_hust_obc_deciphered\\1108\\G_1108_\u4e59738(\u7532).png",
+            "label": 1.0,
+            "model_metric": "0.2040",
+            "threshold": "0.9500"
+        }
+    ]
+}
